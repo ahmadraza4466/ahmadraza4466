@@ -105,10 +105,6 @@ Europe-based software engineer open to long-term remote freelance contracts, B2B
 
 Interested in collaborating with international engineering teams, technology companies, and recruitment partners.
 
-## 📊 GitHub Activity
-
-![GitHub Streak](https://streak-stats.demolab.com?user=ahmadraza4466&theme=github-dark&hide_border=true)
-
 ## 🤝 Let's Connect
 
 - **Portfolio:** [ahmadraza4466.github.io](https://ahmadraza4466.github.io)
